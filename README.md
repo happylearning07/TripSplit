@@ -5,6 +5,10 @@
 
 Collaborative group trip planner: multi-stop routes, friends who join late or leave early, shared expenses, and a minimised settlement plan.
 
+
+https://github.com/user-attachments/assets/3adb82f3-d489-489f-b2e9-d7f0b0dd6990
+
+
 Built for the GDG IIT Patna × Hack2Skill hackathon.
 
 ## Live demo
@@ -328,9 +332,7 @@ Demo settlement: Karan → Aman ₹2,900; Riya → Aman ₹1,700; Neha → Aman 
 2. Sometimes a refresh is required on admin to update who all left before adding the expense , so that their names get unmarked. This can be improved later.
 3. Currently we can run on different browsers , later a dedicated authentication system with proper login/logout functionality can be added in a future version.
 
-
-https://github.com/user-attachments/assets/dcfc0254-097f-40fc-9d5c-e150fcbd04d9
-
+https://github.com/user-attachments/assets/60b0b213-d79c-471c-b32d-b96122bad6d6
 
 
 
