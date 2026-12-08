@@ -18,18 +18,15 @@ Built for the GDG IIT Patna × Hack2Skill hackathon.
 
 ## Features (core)
 
-1. **Trip & group** — name, origin, destination, dates, currency, shareable join code/link, admin vs member, join timestamps, mark left/inactive.  <img width="305" height="362" alt="image" src="https://github.com/user-attachments/assets/1968ce27-6ebf-459e-92e5-c725939e3d2e" />                                     
+1. **Trip & group** - name, origin, destination, dates, currency, shareable join code/link, admin vs member, join timestamps, mark left/inactive.                            
+2. **Route** - origin + destination + unlimited stops; add in the middle, reorder, edit; travel mode on every leg (car/cab, bus, train, flight, bike, walking) arrival/departure, stay duration, notes.     
+3. **Expenses** - title, amount, category, date, payer, equal or exact split, fixed costs, rounding that always sums to the total.                                           
+4. **Late joiner / early leaver** - default split list is people who were on the trip at the expense timestamp. Admins can explicitly include someone who was not.           
+5. **Live balances** - net owed / owes at any time. 
+6. **End-of-trip analysis** - totals, paid vs consumed, category pie, day-wise bar chart, debt-simplified settlement. 
+7. **Sync** - all members share one trip record. Server-sent events plus polling. Concurrent route saves use a version check so a stale overwrite is rejected and the latest trip is reloaded.
 
-2. **Route** — origin + destination + unlimited stops; add in the middle, reorder, edit; travel mode on every leg (car/cab, bus, train, flight, bike, walking) arrival/departure, stay duration, notes. <img width="573" height="440" alt="image" src="https://github.com/user-attachments/assets/bbcf21d5-9a9e-43fe-b5a7-e98a13708cd1" />      
-
-3. **Expenses** — title, amount, category, date, payer, equal or exact split, fixed costs, rounding that always sums to the total.                                                                  <img width="763" height="431" alt="image" src="https://github.com/user-attachments/assets/a5b5d5cb-5d01-4904-8475-f574278c619a" />
-
-4. **Late joiner / early leaver** — default split list is people who were on the trip at the expense timestamp. Admins can explicitly include someone who was not.                                      <img width="776" height="436" alt="image" src="https://github.com/user-attachments/assets/eff7f09a-03c3-47f4-b20d-3cf2e73fc1b6" />
-
-5. **Live balances** — net owed / owes at any time. 
-6. **End-of-trip analysis** — totals, paid vs consumed, category pie, day-wise bar chart, debt-simplified settlement. 
-7. **Sync** — all members share one trip record. Server-sent events plus polling. Concurrent route saves use a version check so a stale overwrite is rejected and the latest trip is reloaded.
-<img width="434" height="436" alt="image" src="https://github.com/user-attachments/assets/6269f1d4-3eea-4bd5-93d8-73c2f621f5a5" />
+   <img width="305" height="362" alt="image" src="https://github.com/user-attachments/assets/1968ce27-6ebf-459e-92e5-c725939e3d2e" />    <img width="573" height="440" alt="image" src="https://github.com/user-attachments/assets/bbcf21d5-9a9e-43fe-b5a7-e98a13708cd1" />   <img width="705" height="361" alt="image" src="https://github.com/user-attachments/assets/a5b5d5cb-5d01-4904-8475-f574278c619a" />   <img width="600" height="436" alt="image" src="https://github.com/user-attachments/assets/eff7f09a-03c3-47f4-b20d-3cf2e73fc1b6" /> <img width="300" height="436" alt="image" src="https://github.com/user-attachments/assets/6269f1d4-3eea-4bd5-93d8-73c2f621f5a5" />
 
 ## Extra features
 
@@ -44,6 +41,9 @@ Built for the GDG IIT Patna × Hack2Skill hackathon.
 - Deterministic money math covered by `npm run test:logic`
 - Expense search, category filter, CSV export, and “your share” on each card
 - Browser cache + merge so expenses are not wiped by a stale refresh
+  
+  <img width="208" height="149" alt="image" src="https://github.com/user-attachments/assets/f54fb338-afd5-4b07-8a2a-a0d6773a86f2" />  <img width="174" height="281" alt="image" src="https://github.com/user-attachments/assets/0ced0bb1-dc56-4470-a62b-9ce94eb16cca" /> <img width="434" height="241" alt="image" src="https://github.com/user-attachments/assets/01245d18-b3e8-464c-adca-3caef5129914" /> <img width="166" height="28" alt="image" src="https://github.com/user-attachments/assets/62099830-256e-4557-a4ac-77a9d3265c92" /> <img width="441" height="248" alt="image" src="https://github.com/user-attachments/assets/7f19442f-c675-4b03-91c8-7e7d75038ee0" /> <img width="461" height="266" alt="image" src="https://github.com/user-attachments/assets/1bf580c6-79f8-455f-b66a-93fc9efb9812" /> <img width="467" height="221" alt="image" src="https://github.com/user-attachments/assets/2080e7ff-b4bc-4e96-ac79-66960331b056" />
+
 
 ## Tech stack
 
@@ -134,19 +134,8 @@ src/lib/seed.ts        Rajasthan demo
 src/components/        UI
 ```
 
-## Screenshots
-
-Run the app and capture:
-
-1. Homepage with demo personas
-2. Route tab (Delhi → Jaipur → Ajmer → Pushkar → Udaipur)
-3. Expenses including hotel / dinner / scooter
-4. Live balances
-5. Closed-trip settlement with charts
-
 ## Evaluator walkthrough (click-by-click)
 
-Use this before submission to confirm every core requirement and edge case.
 
 **Live:** [https://tripsplit-chi-three.vercel.app](https://tripsplit-chi-three.vercel.app)
 
@@ -292,7 +281,7 @@ Demo settlement: Karan → Aman ₹2,900; Riya → Aman ₹1,700; Neha → Aman 
 ### 4.7 Deployment
 
 - Live URL: [https://tripsplit-chi-three.vercel.app](https://tripsplit-chi-three.vercel.app)
-- Link this GitHub repo on the submission form after you push.
+
 
 ---
 
@@ -334,4 +323,14 @@ Demo settlement: Karan → Aman ₹2,900; Riya → Aman ₹1,700; Neha → Aman 
 8. **Route**: map, travel times, local food/places.
 9. Aman → **Close trip** → **Settle**.
 
-**Suggested submission order:** demo as Aman → Incognito as Neha → Route + Expenses + People + Overview → Close trip / Settle → phone width → paste live URL + GitHub.
+**Some Points To Be Noted**
+1. RAJASTHAN Trip and its demo code is just for illustration purposes. You can create any trip with any demo code.
+2. Sometimes a refresh is required on admin to update who all left before adding the expense , so that their names get unmarked. This can be improved later.
+3. Currently we can run on different browsers , later a dedicated authentication system with proper login/logout functionality can be added in a future version.
+
+
+https://github.com/user-attachments/assets/dcfc0254-097f-40fc-9d5c-e150fcbd04d9
+
+
+
+
