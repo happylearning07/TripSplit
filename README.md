@@ -1,4 +1,7 @@
 # TripSplit
+<img width="615" height="440" alt="image" src="https://github.com/user-attachments/assets/95a83db7-319e-4a03-a829-908a6ad00a0f" /> <img width="200" height="366" alt="image" src="https://github.com/user-attachments/assets/d3aeae69-2813-4d08-ad2d-c2c6efc043fe" />
+
+
 
 Collaborative group trip planner: multi-stop routes, friends who join late or leave early, shared expenses, and a minimised settlement plan.
 
@@ -15,13 +18,18 @@ Built for the GDG IIT Patna × Hack2Skill hackathon.
 
 ## Features (core)
 
-1. **Trip & group** — name, origin, destination, dates, currency, shareable join code/link, admin vs member, join timestamps, mark left/inactive.
-2. **Route** — origin + destination + unlimited stops; add in the middle, reorder, edit; travel mode on every leg (car/cab, bus, train, flight, bike, walking); arrival/departure, stay duration, notes.
-3. **Expenses** — title, amount, category, date, payer, equal or exact split, fixed costs, rounding that always sums to the total.
-4. **Late joiner / early leaver** — default split list is people who were on the trip at the expense timestamp. Admins can explicitly include someone who was not.
-5. **Live balances** — net owed / owes at any time.
-6. **End-of-trip analysis** — totals, paid vs consumed, category pie, day-wise bar chart, debt-simplified settlement.
+1. **Trip & group** — name, origin, destination, dates, currency, shareable join code/link, admin vs member, join timestamps, mark left/inactive.  <img width="305" height="362" alt="image" src="https://github.com/user-attachments/assets/1968ce27-6ebf-459e-92e5-c725939e3d2e" />                                     
+
+2. **Route** — origin + destination + unlimited stops; add in the middle, reorder, edit; travel mode on every leg (car/cab, bus, train, flight, bike, walking) arrival/departure, stay duration, notes. <img width="573" height="440" alt="image" src="https://github.com/user-attachments/assets/bbcf21d5-9a9e-43fe-b5a7-e98a13708cd1" />      
+
+3. **Expenses** — title, amount, category, date, payer, equal or exact split, fixed costs, rounding that always sums to the total.                                                                  <img width="763" height="431" alt="image" src="https://github.com/user-attachments/assets/a5b5d5cb-5d01-4904-8475-f574278c619a" />
+
+4. **Late joiner / early leaver** — default split list is people who were on the trip at the expense timestamp. Admins can explicitly include someone who was not.                                      <img width="776" height="436" alt="image" src="https://github.com/user-attachments/assets/eff7f09a-03c3-47f4-b20d-3cf2e73fc1b6" />
+
+5. **Live balances** — net owed / owes at any time. 
+6. **End-of-trip analysis** — totals, paid vs consumed, category pie, day-wise bar chart, debt-simplified settlement. 
 7. **Sync** — all members share one trip record. Server-sent events plus polling. Concurrent route saves use a version check so a stale overwrite is rejected and the latest trip is reloaded.
+<img width="434" height="436" alt="image" src="https://github.com/user-attachments/assets/6269f1d4-3eea-4bd5-93d8-73c2f621f5a5" />
 
 ## Extra features
 
