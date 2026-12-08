@@ -332,7 +332,11 @@ Demo settlement: Karan → Aman ₹2,900; Riya → Aman ₹1,700; Neha → Aman 
 2. Sometimes a refresh is required on admin to update who all left before adding the expense , so that their names get unmarked. This can be improved later.
 3. Currently we can run on different browsers , later a dedicated authentication system with proper login/logout functionality can be added in a future version.
 
-https://github.com/user-attachments/assets/60b0b213-d79c-471c-b32d-b96122bad6d6
+---
+
+**Built with ❤️ for the GDG IIT Patna × Hack2Skill Hackathon.**
+
+*Plan Together. Split Fairly.* 🚀
 
 
 
